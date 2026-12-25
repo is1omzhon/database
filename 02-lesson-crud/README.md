@@ -28,3 +28,6 @@ ishlashni mustahkamlash. LIKE yoki wildcard ishlatilmaydi.
 - Northwind jadval va ustun nomlari kichik harflarda yozilgan.
 - LIKE yoki wildcard ishlatilmagan.
 - Barcha so'rovlar `NorthwindDb` database'ida bajarilgan.
+
+### Loyihani ishka tushurish
+![Tavsif matni](/02-lesson-crud/assets/run_tasks.gif)
