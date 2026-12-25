@@ -30,4 +30,4 @@ ishlashni mustahkamlash. LIKE yoki wildcard ishlatilmaydi.
 - Barcha so'rovlar `NorthwindDb` database'ida bajarilgan.
 
 ### Loyihani ishka tushurish
-![Tavsif matni](/assets/run_tasks.gif)
+![Tavsif matni](assets/run_tasks.gif)
