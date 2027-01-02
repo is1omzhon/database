@@ -54,3 +54,4 @@ qo‘llash.
   har biri alohida bajarilgan.
 - 19–20-topshiriqlarda `BEGIN` / `ROLLBACK` ishlatilgan, ma’lumotlar tiklangan.
 - Mavjud `NorthwindDb`, `SchoolRelationshipsDb` va boshqa bazalarga tegilmagan.
+
