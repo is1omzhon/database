@@ -96,3 +96,19 @@ VALUES
 
 -- default qiymatni kurish
 SELECT "StudentId", "FirstName", "IsActive" FROM public."Students";
+
+-- 12
+Insert into public."StudentProfiles" ("StudentId", "BirthDate", "Address")
+Values
+	(1, DATE '2003-03-07','Toshkent');
+
+Insert into public."Enrolliments" ("StudentId", "CourseId")
+	Values (1, 1),
+			(1, 2),
+			(2, 1);
+-- 13
+Select * from public."Students";
+Select * from public."Teachers"; 
+Select * from public."StudentProfiles";
+Select * from public."Enrolliments";
+Select * from public."Courses";
